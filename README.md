@@ -1,4 +1,5 @@
 # Flood Shield — Server Flood Simulation & Zero-Trust Integrity Shield
+**[▶ Launch Interactive Live Demo](https://sypher-ai.github.io/flood-shield-gorgon/)**
 
 A real-time 2D computer graphics application built in **C++17** using the **Gorgon Graphics Framework**. It visualizes how a request flood impacts a bounded FIFO server queue and how simple perimeter defences mitigate the overload.
 
