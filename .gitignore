@@ -1,0 +1,9 @@
+build/
+bin/
+*.exe
+*.obj
+*.o
+*.user
+*.suo
+.vs/
+.vscode/
